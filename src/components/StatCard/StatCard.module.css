@@ -1,0 +1,26 @@
+.cardContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1.25rem;
+    width: 100%;
+    max-width: 400px;
+    padding: 1rem;
+}
+
+.icon {
+    font-size: 2rem;
+    color: var(--indigo);
+}
+
+.title {
+    font-weight: 700;
+    color: var(--text-heading);
+    font-size: 1.25rem;
+}
+
+.description {
+    font-size: 0.75rem;
+    text-align: justify;
+}
