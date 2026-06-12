@@ -1,0 +1,134 @@
+:root {
+    --bg-main: #f8fafc;
+    --bg-surface: #ffffff;
+    --bg-elevated: #f1f5f9;
+
+    --text-heading: #0f172a;
+    --text-body: #334155;
+    --text-subtext: #64748b;
+
+    --indigo: #6366f1;
+    --indigo-hover: #4f46e5;
+    --indigo-light: #e0e7ff;
+
+    --blue: #3b82f6;
+    --blue-hover: #1d4ed8;
+    --blue-light: #eff6ff;
+
+    --cyan: #06b6d4;
+    --cyan-hover: #0891b2;
+    --cyan-light: #ecfeff;
+
+    --emerald: #10b981;
+    --emerald-hover: #059669;
+    --emerald-light: #d1fae5;
+
+    --green: #22c55e;
+    --green-hover: #16a34a;
+    --green-light: #f0fdf4;
+
+    --yellow: #eab308;
+    --yellow-hover: #ca8a04;
+    --yellow-light: #fefce8;
+
+    --orange: #f97316;
+    --orange-hover: #ea580c;
+    --orange-light: #fff7ed;
+
+    --red: #ef4444;
+    --red-hover: #dc2626;
+    --red-light: #fee2e2;
+
+    --pink: #ec4899;
+    --pink-hover: #db2777;
+    --pink-light: #fdf2f8;
+
+    --purple: #a855f7;
+    --purple-hover: #9333ea;
+    --purple-light: #f3e8ff;
+
+    --fuchsia: #d946ef;
+    --fuchsia-hover: #c026d3;
+    --fuchsia-light: #fdf4ff;
+
+    --border-light: #e2e8f0;
+    --border-focus: #a5b4fc;
+
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    --transition-speed: 0.3s;
+}
+
+[data-theme="dark"] {
+    --bg-main: #0b0f19;
+    --bg-surface: #111827;
+    --bg-elevated: #1f2937;
+
+    --text-heading: #f8fafc;
+    --text-body: #cbd5e1;
+    --text-subtext: #94a3b8;
+
+    --indigo: #818cf8;
+    --indigo-hover: #6366f1;
+    --indigo-light: rgba(99, 102, 241, 0.15);
+
+    --blue: #60a5fa;
+    --blue-hover: #3b82f6;
+    --blue-light: rgba(59, 130, 246, 0.15);
+
+    --cyan: #22d3ee;
+    --cyan-hover: #06b6d4;
+    --cyan-light: rgba(6, 182, 212, 0.15);
+
+    --emerald: #34d399;
+    --emerald-hover: #10b981;
+    --emerald-light: rgba(16, 185, 129, 0.15);
+
+    --green: #4ade80;
+    --green-hover: #22c55e;
+    --green-light: rgba(34, 197, 94, 0.15);
+
+    --yellow: #facc15;
+    --yellow-hover: #eab308;
+    --yellow-light: rgba(234, 179, 8, 0.15);
+
+    --orange: #fb923c;
+    --orange-hover: #f97316;
+    --orange-light: rgba(249, 115, 22, 0.15);
+
+    --red: #f87171;
+    --red-hover: #ef4444;
+    --red-light: rgba(239, 68, 68, 0.15);
+
+    --pink: #f472b6;
+    --pink-hover: #ec4899;
+    --pink-light: rgba(236, 72, 153, 0.15);
+
+    --purple: #c084fc;
+    --purple-hover: #a855f7;
+    --purple-light: rgba(168, 85, 247, 0.15);
+
+    --fuchsia: #e879f9;
+    --fuchsia-hover: #d946ef;
+    --fuchsia-light: rgba(217, 70, 239, 0.15);
+
+    --border-light: #1e293b;
+    --border-focus: #4f46e5;
+
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.5);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.5);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-body);
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+    transition: background-color var(--transition-speed) ease, color var(--transition-speed) ease;
+}
