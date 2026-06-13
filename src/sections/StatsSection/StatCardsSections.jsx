@@ -1,5 +1,5 @@
 import style from "./StatCardsSections.module.css"
-import StatCard from "../../src/components/StatCard/StatCard.jsx";
+import StatCard from "../../components/StatCard/StatCard.jsx";
 import {faClock, faMicrophone, faPeopleGroup} from "@fortawesome/free-solid-svg-icons";
 
 export default function StatCardsSection() {

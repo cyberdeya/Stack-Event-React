@@ -1,9 +1,8 @@
-import StatCardsSection from "../sections/StatCardSection/StatCardsSections.jsx";
+import SpeakersSection from "./sections/SpeakersSection/SpeakersSection.jsx";
 
 export default function App() {
     return(
         <div className="App">
-            <StatCardsSection />
         </div>
     )
 }

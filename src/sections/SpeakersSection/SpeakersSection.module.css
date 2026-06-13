@@ -1,0 +1,36 @@
+.section {
+    max-width: 1200px;
+    margin-inline: auto;
+    padding-inline: 2rem;
+}
+
+.title {
+    text-align: center;
+    color: var(--text-heading);
+}
+
+.title:after {
+    display: block;
+    content: '';
+    width: 4rem;
+    height: 4px;
+    background-color: var(--indigo);
+    margin-inline: auto;
+    margin-top: 0.8rem;
+}
+
+.description {
+    text-align: center;
+    margin-block: 1rem 3rem;
+}
+
+.swiperContainer {
+    width: 100%;
+    padding-block: 20px 50px;
+}
+
+.swiperSlideCustom {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
